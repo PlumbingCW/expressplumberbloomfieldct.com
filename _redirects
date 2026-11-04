@@ -1,0 +1,1 @@
+# Intentionally empty: Cloudflare Pages serves slug/index.html natively. Add real 301s only for legacy or cross-domain paths.
